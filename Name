@@ -1,0 +1,261 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Repository Naming Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(135deg, #0f0c29 0%, #302b63 100%);
+            color: #e6e6e6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            color: white;
+            font-weight: bold;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .card h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #ff9a9e;
+        }
+        
+        .card p {
+            line-height: 1.6;
+            margin-bottom: 15px;
+            color: #d0d0d0;
+        }
+        
+        .tips-list {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .tips-list li {
+            margin-bottom: 12px;
+            padding-left: 25px;
+            position: relative;
+            line-height: 1.5;
+        }
+        
+        .tips-list li:before {
+            content: "💡";
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+        
+        .examples {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .example-item {
+            background: rgba(255, 154, 158, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 3px solid #ff9a9e;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+        }
+        
+        .do-dont {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-top: 20px;
+        }
+        
+        .do-section, .dont-section {
+            padding: 20px;
+            border-radius: 12px;
+        }
+        
+        .do-section {
+            background: rgba(76, 209, 55, 0.1);
+            border-left: 3px solid #4cd137;
+        }
+        
+        .dont-section {
+            background: rgba(231, 76, 60, 0.1);
+            border-left: 3px solid #e74c3c;
+        }
+        
+        .do-section h3, .dont-section h3 {
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+        
+        .do-section h3 {
+            color: #4cd137;
+        }
+        
+        .dont-section h3 {
+            color: #e74c3c;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #888888;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .card {
+                padding: 20px;
+            }
+            
+            .do-dont {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">📝</div>
+            <h1>How to Name Your GitHub Repository</h1>
+            <p class="subtitle">Practical tips and examples for the perfect repository name</p>
+        </div>
+        
+        <div class="card">
+            <h2>🎯 Core Principles</h2>
+            <ul class="tips-list">
+                <li><strong>Be specific</strong> - the name should reflect what your project does</li>
+                <li><strong>Use kebab-case</strong> - separate words with hyphens (my-awesome-project)</li>
+                <li><strong>Avoid uppercase letters</strong> - use only lowercase letters</li>
+                <li><strong>Make it memorable</strong> - keep it short, clear, and unique</li>
+                <li><strong>No special characters</strong> - only letters, numbers, and hyphens</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2>✨ Examples of Good Names</h2>
+            <div class="examples">
+                <div class="example-item">todo-app</div>
+                <div class="example-item">weather-dashboard</div>
+                <div class="example-item">ecommerce-api</div>
+                <div class="example-item">blog-engine</div>
+                <div class="example-item">chat-application</div>
+                <div class="example-item">portfolio-website</div>
+                <div class="example-item">task-manager</div>
+                <div class="example-item">recipe-book</div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>✅ Do's and Don'ts</h2>
+            <div class="do-dont">
+                <div class="do-section">
+                    <h3>✅ Do This</h3>
+                    <ul class="tips-list">
+                        <li>user-authentication</li>
+                        <li>image-processor</li>
+                        <li>data-visualizer</li>
+                        <li>api-wrapper</li>
+                        <li>mobile-first-design</li>
+                    </ul>
+                </div>
+                <div class="dont-section">
+                    <h3>❌ Avoid This</h3>
+                    <ul class="tips-list">
+                        <li>MyProject123</li>
+                        <li>awesome_stuff!</li>
+                        <li>PROJECT-NAME</li>
+                        <li>my super app</li>
+                        <li>test12345</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="card">
+            <h2>💡 Additional Tips</h2>
+            <p><strong>For personal projects:</strong> Add your name or username as a prefix if the name might be taken.</p>
+            <p><strong>For learning projects:</strong> Include the course name or technology (react-todo-app, python-web-scraper).</p>
+            <p><strong>For libraries:</strong> Use a language prefix (js-date-utils, python-config-parser).</p>
+            <p><strong>Check availability:</strong> Make sure the name isn't already used by popular repositories.</p>
+        </div>
+        
+        <div class="footer">
+            <p>A great name is the first step to a successful project! 🚀</p>
+        </div>
+    </div>
+</body>
+</html>
+```
